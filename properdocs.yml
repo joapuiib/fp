@@ -14,13 +14,16 @@ extra:
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/joanpuigcerver/
       name: Joan Puigcerver a LinkedIn
+    - icon: fp-terminal-mono
+      link: https://joapuiib.github.io/fp/
+      name: "FP – Apunts de Formació Professional"
 
 theme:
   name: material-joapuiib
   email: "j.puigcerveribanez@edu.gva.es"
   icon:
-    logo: material/book-open-page-variant
-  favicon: material/book-open-page-variant
+    logo: fp-terminal-mono
+  favicon: fp-terminal
 
 extra_css:
   - stylesheets/colored-cards.css
