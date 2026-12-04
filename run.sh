@@ -23,6 +23,7 @@ ALL=0
 SPELL_SOURCES=''
 COPILOT=0
 SKIP=0
+PORT=''
 
 ARGS=''
 SPELL_ARGS=''
@@ -51,6 +52,14 @@ while [ $# -gt 0 ] ; do
             ;;
         --all)
             ALL=1
+            ;;
+        -p | --port)
+            PORT=$2
+            if [ -z "$PORT" ]; then
+                print_error "Missing port number."
+                exit 1
+            fi
+            shift
             ;;
         --skip)
             SKIP=1
@@ -109,6 +118,9 @@ fi
 source $VENV_DIR/bin/activate
 
 COMMAND="serve --livereload"
+if [ -n "$PORT" ]; then
+    COMMAND="$COMMAND --dev-addr 127.0.0.1:$PORT"
+fi
 if [ $BUILD -eq 1 ]; then
     COMMAND="build"
 fi
