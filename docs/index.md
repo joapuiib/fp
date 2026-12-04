@@ -49,15 +49,15 @@ Recull d'apunts i recursos per a mòduls professionals de cicles formatius i for
 <span class="badge course">SMX</span>
 </div>
 
-### [:fontawesome-solid-shield-halved:{ .lg .middle } SI: Seguretat informàtica](../smx-si/)
+### [:lucide-shield-check:{ .lg .middle } SI: Seguretat informàtica](../smx-si/)
 
 Seguretat física i lògica, encriptació i certificats digitals.
 
-- :material-office-building: Seguretat Física
-- :material-server-network: Seguretat Lògica
-- :material-wall: iptables
-- :material-lock: Encriptació
-- :octicons-id-badge-16: Certificats digitals
+- :lucide-building: Seguretat Física
+- :lucide-monitor-cog: Seguretat Lògica
+- :lucide-brick-wall: iptables
+- :lucide-lock: Encriptació
+- :lucide-id-card: Certificats digitals
 
 </div>
 
@@ -66,18 +66,18 @@ Seguretat física i lògica, encriptació i certificats digitals.
 <span class="badge course">ASIX</span>
 <span class="badge course">DAM</span>
 <span class="badge course">DAW</span>
-<span class="badge status-wip">:material-crane: En construcció</span>
+<span class="badge status-wip">:lucide-construction: En construcció</span>
 </div>
 
-### [:material-database-outline:{ .lg .middle } BD: Bases de dades](../bd/)
+### [:lucide-database:{ .lg .middle } BD: Bases de dades](../bd/)
 
 Disseny, modelat i consultes amb bases de dades relacionals i documentals.
 
 - :simple-mariadb: MariaDB
 - :simple-mongodb: MongoDB
-- :fontawesome-solid-diagram-project: Model Entitat-Relació
-- :octicons-table-16: Model relacional
-- :material-database-export: SQL
+- :lucide-workflow: Model Entitat-Relació
+- :lucide-table-2: Model relacional
+- :lucide-database-search: SQL
 
 </div>
 
@@ -86,14 +86,17 @@ Disseny, modelat i consultes amb bases de dades relacionals i documentals.
 <span class="badge course">ASIX</span>
 </div>
 
-### [:material-database-cog-outline:{ .lg .middle } ASGBD: Administració de SGBD](../asix-asgbd/)
+### [:lucide-database-zap:{ .lg .middle } ASGBD: Administració de Sistemes Gestors de Bases de Dades](../asix-asgbd/)
 
 Administració de servidors de bases de dades, usuaris, còpies i desplegament.
 
 - :simple-postgresql: PostgreSQL
-- :material-database-sync: Oracle Database
+- :lucide-database: Oracle Database
 - :simple-docker: Docker
-- :fontawesome-solid-user-shield: Gestió d'usuaris
+- :lucide-shield-user: Gestió d'usuaris
+- :lucide-lock: Encriptació
+- :lucide-database-backup: Còpies de seguretat
+- :lucide-file-code: PL/SQL
 
 </div>
 
@@ -102,11 +105,13 @@ Administració de servidors de bases de dades, usuaris, còpies i desplegament.
 <span class="badge course">ASIX</span>
 </div>
 
-### [:material-script-text-outline:{ .lg .middle } IP: Introducció a la Programació](../asix-ip/)
+### [:lucide-square-terminal:{ .lg .middle } IP: Introducció a la Programació](../asix-ip/)
 
 Fonaments de programació amb Python.
 
 - :simple-python: Python
+- :lucide-terminal: argparse
+- :lucide-split: subprocess
 
 </div>
 
@@ -115,16 +120,16 @@ Fonaments de programació amb Python.
 <span class="badge course">ASIX</span>
 </div>
 
-### [:material-server-outline:{ .lg .middle } ASIX2-PI: Projecte Intermodular de 2n d'ASIX](../asix-pi/)
+### [:lucide-server:{ .lg .middle } ASIX2-PI: Projecte Intermodular de 2n d'ASIX](../asix-pi/)
 
 Desplegament d'infraestructura d'empresa: servidors, xarxa i núvol.
 
-- :material-office-building: Implementació d'empresa
+- :lucide-building: Implementació d'empresa
 - :material-aws: Amazon Web Services
-- :material-lan: DNS / DHCP
-- :material-scale-balance: Balanceig de càrrega
-- :octicons-id-badge-16: Certificats digitals
-- :octicons-iterations-16: Scrum
+- :lucide-network: DNS / DHCP
+- :lucide-scale: Balanceig de càrrega
+- :lucide-id-card: Certificats digitals
+- :lucide-repeat-2: Scrum
 - :simple-git: Git
 - :simple-github: GitHub
 
@@ -136,7 +141,7 @@ Desplegament d'infraestructura d'empresa: servidors, xarxa i núvol.
 <span class="badge course">DAW</span>
 </div>
 
-### [:fontawesome-solid-laptop-code:{ .lg .middle } ED: Entorns de Desenvolupament](../daw-ed/)
+### [:lucide-laptop-minimal-check:{ .lg .middle } ED: Entorns de Desenvolupament](../daw-ed/)
 
 Eines i pràctiques de desenvolupament: Java, Git, IDEs, proves i UML.
 
@@ -155,15 +160,16 @@ Eines i pràctiques de desenvolupament: Java, Git, IDEs, proves i UML.
 <span class="badge course">DAM</span>
 </div>
 
-### [:material-shuffle-variant:{ .lg .middle } PSP: Programació de Serveis i Processos](../dam-psp/)
+### [:lucide-shuffle:{ .lg .middle } PSP: Programació de Serveis i Processos](../dam-psp/)
 
 Concurrència, comunicació en xarxa i seguretat en aplicacions Java.
 
 - :material-language-java: Java
-- :material-shuffle-variant: Threads
-- :octicons-arrow-switch-16: Sockets
-- :material-lock: Encriptació
-- :octicons-id-badge-16: Certificats digitals
+- :lucide-cpu: Processos
+- :lucide-shuffle: Threads
+- :lucide-arrow-left-right: Sockets
+- :lucide-lock: Encriptació
+- :lucide-id-card: Certificats digitals
 
 </div>
 
@@ -172,7 +178,7 @@ Concurrència, comunicació en xarxa i seguretat en aplicacions Java.
 <span class="badge course">DAW</span>
 </div>
 
-### [:material-web:{ .lg .middle } DAW1-PI: Projecte Intermodular de 1r de DAW](https://fpmislata-daw1-projecte.github.io/daw-pi/)
+### [:lucide-globe:{ .lg .middle } DAW1-PI: Projecte Intermodular de 1r de DAW](https://fpmislata-daw1-projecte.github.io/daw-pi/)
 
 Disseny i implementació d'una aplicació web completa des de zero.
 
@@ -184,7 +190,7 @@ Disseny i implementació d'una aplicació web completa des de zero.
 - :simple-mongodb: MongoDB
 - :simple-docker: Docker
 - :material-aws: Amazon Web Services
-- :octicons-iterations-16: Scrum
+- :lucide-repeat-2: Scrum
 - :simple-git: Git
 - :simple-github: GitHub
 
@@ -193,19 +199,19 @@ Disseny i implementació d'una aplicació web completa des de zero.
 <div class="subject-card border-deep-purple" data-courses="IABD" markdown="1">
 <div class="card-head" markdown="1">
 <span class="badge course">IABD</span>
-<span class="badge status-wip">:material-crane: En construcció</span>
+<span class="badge status-wip">:lucide-construction: En construcció</span>
 </div>
 
-### [:material-robot-happy-outline:{ .lg .middle } SAA: Sistemes d'Aprenentatge Automàtic](../iabd-saa/)
+### [:lucide-bot:{ .lg .middle } SAA: Sistemes d'Aprenentatge Automàtic](../iabd-saa/)
 
 Aprenentatge automàtic supervisat: regressió, classificació i visualització.
 
 - :simple-python: Python
 - :simple-scikitlearn: Scikit-learn
 - :simple-pandas: Pandas
-- :material-chart-scatter-plot: Matplotlib
-- :octicons-graph-16: Regressió
-- :material-chart-bar: Classificació
+- :lucide-chart-scatter: Matplotlib
+- :lucide-trending-up: Regressió
+- :lucide-chart-column: Classificació
 
 </div>
 
@@ -231,7 +237,9 @@ Curs introductori a Git, GitHub i GitHub Actions orientat a docents.
 
 - :simple-git: Git
 - :simple-github: GitHub
-- :simple-githubactions: GitHub Actions
+- :octicons-play-16: GitHub Actions
+- :octicons-organization-16: Organitzacions
+- :octicons-table-16: Projects
 
 </div>
 
