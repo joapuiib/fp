@@ -35,7 +35,7 @@ plugins:
   - materialx/search
   - material-joapuiib/social:
       enabled: !ENV [CI, false]
-  - material-joapuiib/enviorment
+  - material-joapuiib/environment
   - awesome-nav
   - macros
   - i18n:
