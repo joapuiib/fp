@@ -163,6 +163,29 @@
 .subject-card h3 svg {
   color: var(--card-color, var(--md-primary-fg-color));
 }
+/* icona fora del flux (a l'alçada de la 1a línia); el text té sagnat fix */
+.subject-card h3 {
+  --icon-size: 1.5rem;
+  --icon-gap: .4rem;
+  --line: calc(1.1rem * 1.25); /* font-size * line-height de h3 */
+  padding-left: calc(var(--icon-size) + var(--icon-gap));
+}
+.subject-card h3 .twemoji {
+  position: absolute; /* relatiu a .card-head */
+  left: 1rem;
+  top: .7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--icon-size);
+  height: var(--line);
+  margin: 0;
+}
+.subject-card h3 .twemoji svg {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  max-height: none;
+}
 
 .subject-card .card-desc {
   font-size: .9rem;
