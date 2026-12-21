@@ -46,10 +46,14 @@ Recull d'apunts i recursos per a mòduls professionals de cicles formatius i for
 
 <div class="subject-card border-yellow" data-courses="SMX" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">SMX</span>
-</div>
 
 ### [:lucide-shield-check:{ .lg .middle } SI: Seguretat informàtica](../smx-si/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">SMX</span>
+</div>
 
 Seguretat física i lògica, encriptació i certificats digitals.
 
@@ -63,13 +67,17 @@ Seguretat física i lògica, encriptació i certificats digitals.
 
 <div class="subject-card border-light-green" data-courses="ASIX DAM DAW" markdown="1">
 <div class="card-head" markdown="1">
+
+### [:lucide-database:{ .lg .middle } BD: Bases de dades](../bd/)
+
+</div>
+
+<div class="card-courses" markdown="1">
 <span class="badge course">ASIX</span>
 <span class="badge course">DAM</span>
 <span class="badge course">DAW</span>
 <span class="badge status-wip">:lucide-construction: En construcció</span>
 </div>
-
-### [:lucide-database:{ .lg .middle } BD: Bases de dades](../bd/)
 
 Disseny, modelat i consultes amb bases de dades relacionals i documentals.
 
@@ -83,10 +91,14 @@ Disseny, modelat i consultes amb bases de dades relacionals i documentals.
 
 <div class="subject-card border-green" data-courses="ASIX" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">ASIX</span>
-</div>
 
 ### [:lucide-database-zap:{ .lg .middle } ASGBD: Administració de Sistemes Gestors de Bases de Dades](../asix-asgbd/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">ASIX</span>
+</div>
 
 Administració de servidors de bases de dades, usuaris, còpies i desplegament.
 
@@ -102,10 +114,14 @@ Administració de servidors de bases de dades, usuaris, còpies i desplegament.
 
 <div class="subject-card border-blue" data-courses="ASIX" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">ASIX</span>
-</div>
 
 ### [:lucide-square-terminal:{ .lg .middle } IP: Introducció a la Programació](../asix-ip/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">ASIX</span>
+</div>
 
 Fonaments de programació amb Python.
 
@@ -117,10 +133,14 @@ Fonaments de programació amb Python.
 
 <div class="subject-card border-teal" data-courses="ASIX" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">ASIX</span>
-</div>
 
 ### [:lucide-server:{ .lg .middle } ASIX2-PI: Projecte Intermodular de 2n d'ASIX](../asix-pi/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">ASIX</span>
+</div>
 
 Desplegament d'infraestructura d'empresa: servidors, xarxa i núvol.
 
@@ -137,11 +157,15 @@ Desplegament d'infraestructura d'empresa: servidors, xarxa i núvol.
 
 <div class="subject-card border-cyan" data-courses="DAM DAW" markdown="1">
 <div class="card-head" markdown="1">
+
+### [:lucide-laptop-minimal-check:{ .lg .middle } ED: Entorns de Desenvolupament](../daw-ed/)
+
+</div>
+
+<div class="card-courses" markdown="1">
 <span class="badge course">DAM</span>
 <span class="badge course">DAW</span>
 </div>
-
-### [:lucide-laptop-minimal-check:{ .lg .middle } ED: Entorns de Desenvolupament](../daw-ed/)
 
 Eines i pràctiques de desenvolupament: Java, Git, IDEs, proves i UML.
 
@@ -157,10 +181,14 @@ Eines i pràctiques de desenvolupament: Java, Git, IDEs, proves i UML.
 
 <div class="subject-card border-brown" data-courses="DAM" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">DAM</span>
-</div>
 
 ### [:lucide-shuffle:{ .lg .middle } PSP: Programació de Serveis i Processos](../dam-psp/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">DAM</span>
+</div>
 
 Concurrència, comunicació en xarxa i seguretat en aplicacions Java.
 
@@ -175,10 +203,14 @@ Concurrència, comunicació en xarxa i seguretat en aplicacions Java.
 
 <div class="subject-card border-teal" data-courses="DAW" markdown="1">
 <div class="card-head" markdown="1">
-<span class="badge course">DAW</span>
-</div>
 
 ### [:lucide-globe:{ .lg .middle } DAW1-PI: Projecte Intermodular de 1r de DAW](https://fpmislata-daw1-projecte.github.io/daw-pi/)
+
+</div>
+
+<div class="card-courses" markdown="1">
+<span class="badge course">DAW</span>
+</div>
 
 Disseny i implementació d'una aplicació web completa des de zero.
 
@@ -198,11 +230,15 @@ Disseny i implementació d'una aplicació web completa des de zero.
 
 <div class="subject-card border-deep-purple" data-courses="IABD" markdown="1">
 <div class="card-head" markdown="1">
+
+### [:lucide-bot:{ .lg .middle } SAA: Sistemes d'Aprenentatge Automàtic](../iabd-saa/)
+
+</div>
+
+<div class="card-courses" markdown="1">
 <span class="badge course">IABD</span>
 <span class="badge status-wip">:lucide-construction: En construcció</span>
 </div>
-
-### [:lucide-bot:{ .lg .middle } SAA: Sistemes d'Aprenentatge Automàtic](../iabd-saa/)
 
 Aprenentatge automàtic supervisat: regressió, classificació i visualització.
 
@@ -227,11 +263,15 @@ Aprenentatge automàtic supervisat: regressió, classificació i visualització.
 
 <div class="subject-card border-deep-orange" data-courses="Formacio" markdown="1">
 <div class="card-head" markdown="1">
+
+### [:simple-git:{ .lg .middle } Introducció a Git i GitHub Actions](../curs-git/)
+
+</div>
+
+<div class="card-courses" markdown="1">
 <span class="badge course">Formació del professorat</span>
 <span class="badge status-new">Nou</span>
 </div>
-
-### [:simple-git:{ .lg .middle } Introducció a Git i GitHub Actions](../curs-git/)
 
 Curs introductori a Git, GitHub i GitHub Actions orientat a docents.
 
